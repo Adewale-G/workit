@@ -1,0 +1,45 @@
+.navbar {
+  display: flex;
+  justify-content: center; /* Center the nav-margin container */
+  align-items: center;
+  padding: 15px 20px;
+  background-color: #521a50; /* Dark purple background */
+  color: white;
+}
+
+.nav-margin {
+  display: flex;
+  justify-content: space-between; /* Distribute brand and link within nav-margin */
+  align-items: center;
+  width: 100%; /* Ensure it spans the available width */
+  max-width: 1200px; /* Limit max width for larger screens */
+  margin: 0 80px; /* 80px margin on left and right */
+  box-sizing: border-box; /* Ensure margins don't cause overflow */
+}
+
+.navbar-brand {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.brand-work {
+  font-weight: 900;
+}
+
+.brand-it {
+  font-weight: 100;
+}
+
+.navbar-link {
+  text-decoration: underline;
+  color: white;
+  text-decoration-color: #05af9b;
+  font-size: 16px;
+  text-decoration-thickness: 4px; /* Thicker underline */
+  text-underline-offset: 5px; /* Space between text and underline */
+}
+
+.navbar-link:hover {
+  color: #ffffff;
+  text-decoration-color: #06ba90; /* Darker green on hover */
+}
